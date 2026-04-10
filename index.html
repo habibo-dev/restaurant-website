@@ -1,0 +1,271 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="The Grill House offers a refined fine dining experience with premium grilled selections, crafted sides, and elegant desserts."
+    />
+    <title>The Grill House | International Fine Dining</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header" id="home">
+      <div class="container nav-wrap">
+        <a class="logo" href="#home" aria-label="Back to homepage">
+          <span class="logo-mark">GH</span>
+          <span class="logo-text">The Grill House</span>
+        </a>
+
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="navbar" id="main-menu" aria-label="Main navigation">
+          <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <a class="btn btn-primary nav-cta" href="#contact">Book a Table</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="hero-kicker">Refined Fire Cuisine</p>
+            <h1 id="hero-title">Where Flame Meets Elegance</h1>
+            <p class="hero-description">
+              Indulge in a fine dining experience built on premium ingredients, artistic plating,
+              and signature grilled flavors curated for modern international taste.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#contact">Reserve Now</a>
+              <a class="btn btn-outline" href="#menu">Explore Menu</a>
+            </div>
+          </div>
+
+          <div
+            class="hero-visual"
+            role="img"
+            aria-label="Signature gourmet burger with dramatic lighting"
+          ></div>
+        </div>
+      </section>
+
+      <section class="menu-section" id="menu" aria-labelledby="menu-title">
+        <div class="container">
+          <div class="section-head">
+            <p class="section-kicker">Curated Selection</p>
+            <h2 id="menu-title">Our Signature Menu</h2>
+          </div>
+
+          <div class="menu-category">
+            <h3>Appetizers</h3>
+            <div class="menu-grid">
+              <article class="dish-card">
+                <img
+                  src="https://images.unsplash.com/photo-1541529086526-db283c563270?auto=format&fit=crop&w=900&q=80"
+                  alt="Truffle fries with parmesan"
+                  loading="lazy"
+                />
+                <div class="dish-content">
+                  <h4>Truffle Parmesan Fries</h4>
+                  <p>Crisp hand-cut fries tossed with truffle oil, aged parmesan, and sea salt.</p>
+                  <span class="price">$12</span>
+                </div>
+              </article>
+
+              <article class="dish-card">
+                <img
+                  src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80"
+                  alt="Smoked beef sliders"
+                  loading="lazy"
+                />
+                <div class="dish-content">
+                  <h4>Smoked Beef Sliders</h4>
+                  <p>Mini brioche sliders with smoked cheddar, caramelized onion, and aioli.</p>
+                  <span class="price">$15</span>
+                </div>
+              </article>
+
+              <article class="dish-card">
+                <img
+                  src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=900&q=80"
+                  alt="Grilled shrimp skewers"
+                  loading="lazy"
+                />
+                <div class="dish-content">
+                  <h4>Charred Shrimp Skewers</h4>
+                  <p>Flame-kissed shrimp, citrus glaze, and herb butter drizzle.</p>
+                  <span class="price">$18</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="menu-category">
+            <h3>Main Courses</h3>
+            <div class="menu-grid">
+              <article class="dish-card">
+                <img
+                  src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80"
+                  alt="Signature grilled house burger"
+                  loading="lazy"
+                />
+                <div class="dish-content">
+                  <h4>House Signature Burger</h4>
+                  <p>Prime beef patty, smoked gouda, crispy shallots, and chef sauce.</p>
+                  <span class="price">$24</span>
+                </div>
+              </article>
+
+              <article class="dish-card">
+                <img
+                  src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=900&q=80"
+                  alt="Grilled ribeye steak with herbs"
+                  loading="lazy"
+                />
+                <div class="dish-content">
+                  <h4>Heritage Ribeye Steak</h4>
+                  <p>Wood-fire grilled ribeye served with roasted vegetables and jus.</p>
+                  <span class="price">$38</span>
+                </div>
+              </article>
+
+              <article class="dish-card">
+                <img
+                  src="https://images.unsplash.com/photo-1514516345957-556ca7d90a29?auto=format&fit=crop&w=900&q=80"
+                  alt="Grilled salmon with creamy sauce"
+                  loading="lazy"
+                />
+                <div class="dish-content">
+                  <h4>Cedar Grilled Salmon</h4>
+                  <p>Fresh salmon fillet with lemon cream sauce and seasonal greens.</p>
+                  <span class="price">$31</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="menu-category">
+            <h3>Desserts</h3>
+            <div class="menu-grid">
+              <article class="dish-card">
+                <img
+                  src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=900&q=80"
+                  alt="Chocolate lava cake"
+                  loading="lazy"
+                />
+                <div class="dish-content">
+                  <h4>Valrhona Lava Cake</h4>
+                  <p>Warm dark chocolate center, vanilla bean cream, and berry reduction.</p>
+                  <span class="price">$13</span>
+                </div>
+              </article>
+
+              <article class="dish-card">
+                <img
+                  src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=80"
+                  alt="Caramel cheesecake slice"
+                  loading="lazy"
+                />
+                <div class="dish-content">
+                  <h4>Salted Caramel Cheesecake</h4>
+                  <p>Silky cheesecake on biscuit crust topped with caramel glaze.</p>
+                  <span class="price">$11</span>
+                </div>
+              </article>
+
+              <article class="dish-card">
+                <img
+                  src="https://images.unsplash.com/photo-1519864600265-abb23847ef2c?auto=format&fit=crop&w=900&q=80"
+                  alt="Lemon tart with berries"
+                  loading="lazy"
+                />
+                <div class="dish-content">
+                  <h4>Lemon Velvet Tart</h4>
+                  <p>Buttery tart shell filled with citrus cream and fresh berries.</p>
+                  <span class="price">$10</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="experience-section" id="experience" aria-labelledby="experience-title">
+        <div class="container experience-grid">
+          <div class="experience-content">
+            <p class="section-kicker">Fine Dining Experience</p>
+            <h2 id="experience-title">A Sophisticated Evening of Flavor and Atmosphere</h2>
+            <p>
+              At The Grill House, every detail is curated for elevated dining: ambient lighting,
+              premium cuts, attentive service, and plating that turns each course into a memorable
+              moment.
+            </p>
+            <p>
+              Whether for business dinners or intimate celebrations, our space blends modern luxury
+              with the warmth of open-flame cooking.
+            </p>
+          </div>
+          <div class="experience-image-wrap">
+            <img
+              class="experience-image"
+              src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1200&q=80"
+              alt="Elegant restaurant interior"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="container contact-grid">
+          <div class="contact-card">
+            <p class="section-kicker">Contact</p>
+            <h2 id="contact-title">Plan Your Visit</h2>
+            <p class="contact-line"><strong>Address:</strong> 27 Royal Avenue, Downtown, New York</p>
+            <p class="contact-line"><strong>Working Hours:</strong> Mon - Sun | 12:00 PM - 11:30 PM</p>
+            <a
+              class="btn btn-primary whatsapp-btn"
+              href="https://wa.me/15550001111"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Contact us on WhatsApp
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <p>© 2026 The Grill House. All rights reserved.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="Facebook">Facebook</a>
+          <a href="#" aria-label="TikTok">TikTok</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
